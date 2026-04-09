@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sistem Antrian Rumah Sakit Bima</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>🏥 Rumah Sakit umb</h1>
+      <p>Sistem Antrian Digital</p>
+    </header>
+
+    <div class="container">
+      <h2>Ambil Nomor Antrian</h2>
+
+      <input type="text" id="nama" placeholder="Masukkan Nama Pasien" />
+
+      <select id="poli">
+        <option value="">Pilih Poli</option>
+        <option>Poli Umum</option>
+        <option>Poli Gigi</option>
+        <option>Poli Anak</option>
+        <option>Poli Mata</option>
+        <option>Poli THT</option>
+        <option>Poli Jantung</option>
+        <option>Poli Saraf</option>
+        <option>Poli Kulit</option>
+        <option>Poli Kandungan</option>
+        <option>Poli Bedah</option>
+      </select>
+
+      <p>Nomor Dipanggil</p>
+      <div class="display" id="current">A000</div>
+
+      <p>Nomor Terakhir</p>
+      <div class="display" id="last">A000</div>
+
+      <div class="info" id="infoPasien"></div>
+
+      <button class="ambil" onclick="ambilAntrian()">Ambil Nomor</button>
+      <button class="panggil" onclick="panggilAntrian()">Panggil</button>
+      <button class="reset" onclick="resetAntrian()">Reset</button>
+
+      <div class="riwayat">
+        <h3>Riwayat Antrian</h3>
+        <ol id="riwayatList"></ol>
+      </div>
+    </div>
+
+    <footer>
+      © 2026 Sistem Antrian Rumah Sakit Bima
+      <br />
+      Dibuat oleh : M. Iradatullah (B02240031)
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

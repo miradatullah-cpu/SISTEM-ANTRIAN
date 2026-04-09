@@ -1,0 +1,81 @@
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(to right,#323131,#c2c5c2 );
+margin:0;
+padding:0;
+}
+
+header{
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.container{
+width:500px;
+margin:20px auto;
+background:rgb(99, 97, 97);
+padding:25px;
+border-radius:12px;
+box-shadow: rgb(0, 0, 0) 5px 1px 10px;
+text-align:center;
+}
+
+input,select{
+width:90%;
+padding:10px;
+margin:10px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.display{
+font-size:40px;
+margin:15px 0;
+color:#ffffff;
+}
+
+button{
+padding:10px 15px;
+margin:5px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+font-size:14px;
+}
+
+.ambil{
+background:#636969;
+color:white;
+}
+
+.panggil{
+background:#6e6f70;
+color:white;
+}
+
+.reset{
+background:#8d8989;
+color:white;
+}
+
+button:hover{
+opacity:0.8;
+}
+
+.info{
+margin-top:15px;
+font-size:16px;
+}
+
+.riwayat{
+margin-top:20px;
+text-align:left;
+}
+
+footer{
+text-align:center;
+margin-top:20px;
+color:white;
+padding:10px;
+}
